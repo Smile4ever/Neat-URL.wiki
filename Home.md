@@ -1,1 +1,1 @@
-Welcome to the firefoxaddons wiki!
+Welcome to the Neat URL wiki!
