@@ -8,7 +8,7 @@
 
 `font, image, imageset, main_frame, media, object, object_subrequest, script, stylesheet, sub_frame, websocket, xbl, xml_dtd, xmlhttprequest, xslt, other`
 
-Removed `beacon, ping` from upper **Suggested URL request types** since I am having those blocked generally over Firefox `about:config` preferences by:
+Removed `beacon, ping` from upper **Suggested URL request types** since I am having those blocked generally over Firefox `about:config` preferences by (source [ghacks-user.js](https://github.com/ghacksuserjs/ghacks-user.js/blob/master/user.js)):
 ``` js
 user_pref("browser.send_pings", false);
 user_pref("browser.send_pings.require_same_host", true);
